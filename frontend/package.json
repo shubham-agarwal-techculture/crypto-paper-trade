@@ -1,0 +1,33 @@
+{
+  "name": "crypto-paper-trade-frontend",
+  "version": "1.0.0",
+  "description": "Web UI for crypto paper trading",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "crypto",
+    "paper-trading",
+    "react",
+    "vite"
+  ],
+  "author": "user",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.16.0",
+    "chart.js": "^4.4.0",
+    "axios": "^1.6.0",
+    "zustand": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.0.4",
+    "vite": "^5.0.8"
+  }
+}
